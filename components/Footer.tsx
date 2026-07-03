@@ -2,68 +2,70 @@ import { Mail, MapPin, Phone } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer
-      id="contact"
-      className="bg-[#05111f] text-white py-16 px-6"
-    >
-      <div className="max-w-7xl mx-auto grid gap-10 lg:grid-cols-3">
-
+    <footer id="contact" className="bg-[#05111f] px-6 py-16 text-white">
+      <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-3">
         <div>
           <h2 className="text-3xl font-black text-yellow-400">
-            Smart Dubai Travels
+            Smart Dubai Travel & Tourism Pvt. Ltd.
           </h2>
 
-          <p className="mt-5 text-white/70 leading-7">
-            Professional travel agency providing visa services,
-            Hajj & Umrah assistance, tours,
-            holiday packages, and worldwide travel support.
+          <p className="mt-5 leading-7 text-white/70">
+            Trusted travel agency in Sialkot, Pakistan for Dubai visas, UAE visa
+            assistance, air tickets, Hajj, Umrah, tours, hotels, and travel
+            consultation.
           </p>
         </div>
 
         <div>
-          <h3 className="font-black text-xl">
-            Quick Links
-          </h3>
+          <h3 className="text-xl font-black">Quick Links</h3>
 
           <ul className="mt-5 space-y-3 text-white/70">
-            <li>Home</li>
-            <li>About</li>
-            <li>Services</li>
-            <li>Visa Services</li>
-            <li>Hajj & Umrah</li>
-            <li>Tours</li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#visa">Visa Services</a></li>
+            <li><a href="#hajj">Hajj & Umrah</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
 
         <div>
-          <h3 className="font-black text-xl">
-            Contact
-          </h3>
+          <h3 className="text-xl font-black">Contact</h3>
 
-          <div className="mt-5 space-y-4">
-
+          <div className="mt-5 space-y-4 text-white/70">
             <p className="flex gap-3">
               <Phone className="text-yellow-400" />
-              +92 3357420059
+              <span>
+                +92 335 7420059
+                <br />
+                +92 332 8231988
+              </span>
             </p>
 
             <p className="flex gap-3">
               <Mail className="text-yellow-400" />
-              info@smartdubaitravels.com
+              smartdubaitravels@gmail.com
             </p>
 
             <p className="flex gap-3">
               <MapPin className="text-yellow-400" />
-              Pakistan
+              <span>
+                Muhammad Khan Plaza
+                <br />
+                Shop No. 13
+                <br />
+                Kapoorwali Airport Road
+                <br />
+                Sialkot, Pakistan
+              </span>
             </p>
-
           </div>
         </div>
-
       </div>
 
-      <div className="border-t border-white/10 mt-12 pt-8 text-center text-white/60">
-        © 2026 Smart Dubai Travels. All Rights Reserved.
+      <div className="mt-12 border-t border-white/10 pt-8 text-center text-white/60">
+        © 2026 Smart Dubai Travel & Tourism Pvt. Ltd. All Rights Reserved.
       </div>
     </footer>
   );

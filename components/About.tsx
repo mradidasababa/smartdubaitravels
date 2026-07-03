@@ -14,16 +14,18 @@ export default function About() {
           </h2>
 
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            Smart Dubai Travels is a trusted travel and tourism service provider
-            in Pakistan, helping customers with visa services, air ticket
-            assistance, Hajj and Umrah support, hotel arrangements, travel
-            insurance, holiday packages, and complete travel guidance.
-          </p>
+  Smart Dubai Travel & Tourism Pvt. Ltd. is a professional travel agency
+  located in Sialkot, Pakistan. We provide reliable travel services including
+  Dubai visit visas, UAE visa assistance, air ticket support, hotel
+  reservations, holiday packages, travel insurance, Hajj & Umrah assistance,
+  and complete travel consultation.
+</p>
 
           <p className="mt-4 text-lg leading-8 text-slate-600">
-            Our mission is to make travel simple, reliable, and stress-free for
-            individuals, families, groups, and corporate clients.
-          </p>
+  Our office is located at Muhammad Khan Plaza, Shop No. 13, Kapoorwali Airport
+  Road, Sialkot. Customers can contact us easily through WhatsApp for fast
+  support, clear guidance, and trusted travel solutions.
+</p>
         </div>
 
         <div className="grid gap-5">

@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Smart Dubai Travels | Visa, Tours, Hajj & Umrah Services",
   description:
-    "Smart Dubai Travels offers visa services, air ticket assistance, Dubai tours, Pakistan tours, Hajj, Umrah, hotel booking and travel support.",
+    "Smart Dubai Travel & Tourism Pvt. Ltd. is a trusted travel agency in Sialkot, Pakistan offering Dubai visas, UAE visas, Hajj & Umrah packages, air ticketing, hotel reservations and holiday packages.",
 };
 
 export default function RootLayout({

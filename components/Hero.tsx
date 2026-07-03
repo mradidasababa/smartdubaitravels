@@ -23,22 +23,30 @@ export default function Hero() {
       <div className="relative z-10 mx-auto grid min-h-[80vh] max-w-7xl items-center gap-12 lg:grid-cols-2">
         <div>
           <motion.p
-            initial={{ opacity: 0, y: 25 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="mb-5 inline-flex rounded-full border border-yellow-400/40 bg-white/10 px-5 py-2 text-sm font-bold text-yellow-300 backdrop-blur-xl"
-          >
-            Pakistan Based Travel & Tourism Agency
-          </motion.p>
+  initial={{ opacity: 0, y: 35 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ delay: 0.2 }}
+  className="mt-6 max-w-2xl text-lg leading-8 text-white/75"
+>
+  Smart Dubai Travel & Tourism Pvt. Ltd. is a trusted travel agency in
+  Sialkot, Pakistan, offering Dubai visit visas, UAE visa assistance,
+  international air ticketing, holiday packages, Hajj & Umrah services,
+  hotel reservations, travel insurance, and professional travel
+  consultation. We are committed to providing reliable, affordable, and
+  customer-focused travel solutions.
+</motion.p>
 
           <motion.h1
-            initial={{ opacity: 0, y: 35 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="text-5xl font-black leading-tight md:text-7xl"
-          >
-            Smart Dubai
-            <span className="block text-yellow-400">Travels</span>
-          </motion.h1>
+  initial={{ opacity: 0, y: 35 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ delay: 0.1 }}
+  className="text-5xl font-black leading-tight md:text-7xl"
+>
+  Smart Dubai
+  <span className="block text-yellow-400">
+    Travel & Tourism Pvt. Ltd.
+  </span>
+</motion.h1>
 
           <motion.p
             initial={{ opacity: 0, y: 35 }}
@@ -68,6 +76,11 @@ export default function Hero() {
               View Services
             </a>
           </div>
+          <p className="mt-6 text-white/70 text-base leading-7">
+  📍 Muhammad Khan Plaza, Shop No. 13,<br />
+  Kapoorwali Airport Road,<br />
+  Sialkot, Pakistan
+</p>
 
           <div className="mt-10 grid max-w-xl gap-4 sm:grid-cols-3">
             {["Visa Support", "Hajj & Umrah", "Tours"].map((item) => (
