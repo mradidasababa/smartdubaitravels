@@ -39,3 +39,16 @@ select[class]:focus-visible {
   outline-offset: 2px;
   box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.35);
 }
+/* Override the homepage inline form styles for the native dropdown. */
+select[class],
+select[class]:focus,
+select[class]:focus-visible {
+  color: #0a1f44 !important;
+  background-color: #ffffff !important;
+}
+
+select[class] option,
+select[class] optgroup {
+  color: #0a1f44 !important;
+  background-color: #ffffff !important;
+}
