@@ -10,3 +10,32 @@ body {
   color: white;
   font-family: Arial, Helvetica, sans-serif;
 }
+}
+
+/* Keep native dropdown options readable: dark navy on white. */
+select[class] {
+  color: #0a1f44;
+  background-color: #ffffff;
+  color-scheme: light;
+}
+
+select[class] option,
+select[class] optgroup {
+  color: #0a1f44;
+  background-color: #ffffff;
+}
+
+select[class] option:checked {
+  color: #0a1f44;
+  background-color: #e8eef8;
+}
+
+select[class]:focus,
+select[class]:focus-visible {
+  color: #0a1f44;
+  background-color: #ffffff;
+  border-color: #c9a227;
+  outline: 2px solid #c9a227;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.35);
+}
