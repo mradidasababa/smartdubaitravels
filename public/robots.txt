@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://smartdubaitravels.com/sitemap.xml
+Sitemap: https://smartdubaitravel.com/sitemap.xml
