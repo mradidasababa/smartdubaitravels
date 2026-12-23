@@ -11,44 +11,31 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-
-/* Keep native dropdown options readable: dark navy on white. */
-select[class] {
-  color: #0a1f44;
-  background-color: #ffffff;
+/* Keep native dropdown options readable: dark navy on white.
+   !important overrides the homepage inline form styles. */
+select {
+  color: #0a1f44 !important;
+  background-color: #ffffff !important;
   color-scheme: light;
 }
 
-select[class] option,
-select[class] optgroup {
-  color: #0a1f44;
-  background-color: #ffffff;
+select option,
+select optgroup {
+  color: #0a1f44 !important;
+  background-color: #ffffff !important;
 }
 
-select[class] option:checked {
-  color: #0a1f44;
-  background-color: #e8eef8;
+select option:checked {
+  color: #0a1f44 !important;
+  background-color: #e8eef8 !important;
 }
 
-select[class]:focus,
-select[class]:focus-visible {
-  color: #0a1f44;
-  background-color: #ffffff;
-  border-color: #c9a227;
-  outline: 2px solid #c9a227;
+select:focus,
+select:focus-visible {
+  color: #0a1f44 !important;
+  background-color: #ffffff !important;
+  border-color: #c9a227 !important;
+  outline: 2px solid #c9a227 !important;
   outline-offset: 2px;
-  box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.35);
-}
-/* Override the homepage inline form styles for the native dropdown. */
-select[class],
-select[class]:focus,
-select[class]:focus-visible {
-  color: #0a1f44 !important;
-  background-color: #ffffff !important;
-}
-
-select[class] option,
-select[class] optgroup {
-  color: #0a1f44 !important;
-  background-color: #ffffff !important;
+  box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.35) !important;
 }
