@@ -1,33 +1,16 @@
-import Contact from "@/components/Contact";
-import FloatingWhatsApp from "@/components/FloatingWhatsApp";
-import Header from "@/components/Header";
-import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Services from "@/components/Services";
-import Visa from "@/components/Visa";
-import Hajj from "@/components/Hajj";
-import Tours from "@/components/Tours";
-import WhyChoose from "@/components/WhyChoose";
-import CTA from "@/components/CTA";
-import Footer from "@/components/Footer";
-import MouseFollower from "@/components/MouseFollower";
-
-export default function Home() {
-  return (
-    <>
-      <MouseFollower />
-      <Header />
-      <Hero />
-      <About />
-      <Services />
-      <Visa />
-      <Hajj />
-      <Tours />
-      <WhyChoose />
-      <CTA />
-      <Contact />
-<Footer />
-      <FloatingWhatsApp />
-    </>
-  );
-}
+const wa="https://wa.me/923357420059";
+const img=(id:string)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=1400&q=80`;
+const services=[['Hajj & Umrah','Umrah packages from Sialkot with caring, clear guidance.','photo-1519817650390-64a93db51149'],['Dubai & UAE Visas','Dubai visa from Pakistan, visit and work visa consultancy.','photo-1512453979798-5ea266f8880c'],['Flight Tickets','Flight tickets in Sialkot for Pakistan and worldwide routes.','photo-1436491865332-7a61a109cc05'],['Hotels & Tours','Hotel bookings and tour packages planned around you.','photo-1566073771259-6a8506099945'],['Travel Insurance','Travel insurance support before you fly.','photo-1488646953014-85cb44e25828'],['Attestation & Corporate','Document attestation, airport transfers and corporate travel.','photo-1486406146926-c627a92ad1ab']];
+const visas=['Dubai / UAE','Schengen','United Kingdom','USA','Canada','Saudi Arabia'];
+const reviews=[['Ali Raza','He is very helping and supportive.'],['Ali Raza Ghumman','Great work'],['Sweet Cake','Best service'],['Awais Ali','Five-star Google review']];
+export default function Home(){return(<main className="lux">
+<style>{`@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap');.lux{font-family:Manrope,system-ui,sans-serif;background:#07111f;color:#fff}.lux a{color:inherit;text-decoration:none}.gold{font-family:'Playfair Display',serif;font-style:italic;color:#d8b36a}.header{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px 5vw;background:rgba(5,15,30,.72);backdrop-filter:blur(18px);border-bottom:1px solid rgba(216,179,106,.35)}.nav{display:flex;gap:22px;font-weight:700;font-size:14px}.hero{min-height:100vh;position:relative;display:flex;align-items:center;padding:130px 5vw 70px;overflow:hidden}.hero:before{content:'';position:absolute;inset:-5%;background:linear-gradient(90deg,rgba(4,12,25,.92),rgba(4,12,25,.35)),url(${img('photo-1512453979798-5ea266f8880c')}) center/cover;animation:zoom 22s ease-in-out infinite alternate}@keyframes zoom{to{transform:scale(1.12) translateY(-18px)}}.hero>*{position:relative;z-index:2}.hero h1{font-size:clamp(44px,7vw,92px);line-height:.98;max-width:850px;margin:14px 0}.hero p{font-size:19px;max-width:650px;color:#e8edf5}.grid{display:grid;grid-template-columns:1.4fr .8fr;gap:40px;width:100%;align-items:center}.glass{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(20px);border-radius:28px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.35)}.glass input,.glass select{width:100%;padding:14px;margin:7px 0;border-radius:12px;border:0}.btn{display:inline-block;background:linear-gradient(135deg,#e7c77e,#b98a3e);color:#07111f!important;font-weight:800;padding:15px 24px;border-radius:999px;margin:8px 8px 0 0}.ghost{background:rgba(255,255,255,.14);color:#fff!important;border:1px solid rgba(255,255,255,.4)}section{padding:90px 5vw}.light{background:#f7f3ea;color:#0b1b30}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 18px 45px rgba(0,0,0,.12);transition:.35s}.card:hover{transform:translateY(-10px)}.card img{width:100%;height:220px;object-fit:cover}.card div{padding:24px}.arch{display:grid;grid-template-columns:1fr 1fr;gap:24px}.arch img{width:100%;height:520px;object-fit:cover;border-radius:260px 260px 24px 24px}.visa{background:#081a33}.visa .row{display:flex;justify-content:space-between;padding:24px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:clamp(24px,4vw,44px);font-weight:800}.faq details{background:#fff;color:#0b1b30;border-radius:16px;padding:20px;margin:12px 0}.mobile{display:none}@media(max-width:800px){.nav{display:none}.grid,.cards,.arch{grid-template-columns:1fr}.hero{padding-top:110px}.mobile{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#07111f}.mobile a{flex:1;text-align:center;padding:16px;font-weight:800;border-top:2px solid #d8b36a}section{padding:65px 6vw}}`}</style>
+<header className="header"><a href="#top"><b>Smart Dubai</b> <span className="gold">Travel & Tourism</span></a><nav className="nav"><a href="#services">Services</a><a href="#umrah">Hajj & Umrah</a><a href="#visas">Visas</a><a href="#reviews">Reviews</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav><a className="btn" href={wa}>WhatsApp</a></header>
+<div className="hero" id="top"><div className="grid"><div><p className="gold">Travel agency in Sialkot, Pakistan</p><h1>Journey beautifully, <span className="gold">from Sialkot to the world.</span></h1><p>Umrah packages from Sialkot, Dubai visa from Pakistan, international visa consultancy and flight tickets in Sialkot — personal guidance at every step.</p><a className="btn" href={wa}>Enquire on WhatsApp</a><a className="btn ghost" href="tel:+923357420059">Call +92 335 7420059</a><p>★★★★★ 5.0 from 6 Google reviews</p></div><form className="glass" action={wa}><h2>Plan your journey</h2><input placeholder="Your name"/><input placeholder="Phone / WhatsApp"/><select><option>Hajj & Umrah</option><option>Dubai / UAE Visa</option><option>Schengen / UK / USA / Canada Visa</option><option>Flights, Hotels & Tours</option></select><input placeholder="Travel date / message"/><a className="btn" href={wa}>Send enquiry</a></form></div></div>
+<section className="light" id="services"><p className="gold">Our services</p><h2 style={{fontSize:48}}>Everything for your next journey</h2><div className="cards">{services.map(s=>(<article className="card" key={s[0]}><img src={img(s[2])} alt={s[0]}/><div><h3>{s[0]}</h3><p>{s[1]}</p><a href={wa}><b>Enquire →</b></a></div></article>))}</div></section>
+<section id="umrah"><p className="gold">Sacred journeys</p><h2 style={{fontSize:52}}>Hajj & Umrah, <span className="gold">with care.</span></h2><div className="arch"><img src={img('photo-1519817650390-64a93db51149')} alt="Kaaba, Makkah"/><img src={img('photo-1585036156171-384164a8c675')} alt="Madinah"/></div><p>Umrah packages from Sialkot with flights, hotels and transfers arranged around your family. Message us for current options.</p><a className="btn" href={wa}>Ask about Umrah</a></section>
+<section className="visa" id="visas"><p className="gold">Visa consultancy Sialkot</p><h2 style={{fontSize:52}}>Visa destinations</h2>{visas.map(v=>(<a className="row" href={wa} key={v}><span>{v}</span><span className="gold">Enquire →</span></a>))}<p>Also flights, hotels, tours, insurance, airport transfers, document attestation and corporate travel.</p></section>
+<section className="light" id="reviews"><p className="gold">Google reviews</p><h2 style={{fontSize:48}}>★★★★★ 5.0 · 6 reviews</h2><div className="cards">{reviews.map(r=>(<article className="card" key={r[0]}><div><p>★★★★★</p><p>“{r[1]}”</p><b>{r[0]}</b></div></article>))}</div></section>
+<section id="faq"><h2 style={{fontSize:48}}>Questions, <span className="gold">answered.</span></h2><div className="faq"><details><summary>Where are you located?</summary><p>Shop 13, Muhammad Khan Plaza, Kapoorwali Airport Road, Sialkot, Pakistan.</p></details><details><summary>Which visas do you help with?</summary><p>Dubai/UAE, Schengen, UK, USA, Canada and Saudi visa consultancy.</p></details><details><summary>What are your opening hours?</summary><p>Please call or WhatsApp to confirm current opening hours.</p></details></div></section>
+<footer className="light" id="contact" style={{padding:'70px 5vw'}}><h2>Smart Dubai Travel & Tourism PVT LTD</h2><p>Shop 13, Muhammad Khan Plaza, Kapoorwali Airport Road, Sialkot, Pakistan</p><p><a href="tel:+923357420059">+92 335 7420059</a> · <a href="tel:+923328231988">+92 332 8231988</a> · <a href="mailto:smartdubaitravels@gmail.com">smartdubaitravels@gmail.com</a></p><p>Opening hours: please call to confirm.</p><p><a href="https://www.tiktok.com/@smartdubaitravels">TikTok @smartdubaitravels</a> · <a href="https://www.youtube.com/@smartdubaitravels">YouTube @smartdubaitravels</a></p></footer>
+<nav className="mobile"><a href="tel:+923357420059">Call</a><a href={wa}>WhatsApp</a><a href="#contact">Enquire</a></nav></main>);}
